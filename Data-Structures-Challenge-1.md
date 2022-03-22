@@ -20,7 +20,9 @@
 
 - remove() of Interface (queue) returns and removes the element in the container at the front. It deletes the head of the container. The method throws an NoSuchElementException when the Queue is empty. amogus
 
-<img width="478" alt="Screen Shot 2022-03-21 at 9 32 30 AM" src="https://user-images.githubusercontent.com/72888867/159309145-266a2ce4-995b-490f-8e16-ccf9daeddb53.png">
+https://github.com/iBraskyy/csa-individual/blob/gh-pages/QUEUE.java
+
+click on the link to see queue code
 
 
 To add an element in a queue, we can use the add() method. The insertion order is not kept in the PriorityQueue. The elements are stored based on the priority order which is ascending by default.
