@@ -5,7 +5,7 @@
 
 <img width="562" alt="Screen Shot 2022-03-21 at 9 31 11 AM" src="https://user-images.githubusercontent.com/72888867/159308204-541b67a1-f8ed-48ca-a3da-224e41042a31.png">
 
-
+[linked list code](https://github.com/iBraskyy/csa-individual/blob/gh-pages/LinkedList.java)
 
 
 
@@ -20,9 +20,7 @@
 
 - remove() of Interface (queue) returns and removes the element in the container at the front. It deletes the head of the container. The method throws an NoSuchElementException when the Queue is empty. amogus
 
-https://github.com/iBraskyy/csa-individual/blob/gh-pages/QUEUE.java
-
-click on the link to see queue code
+[click on the link to see queue code](https://github.com/iBraskyy/csa-individual/blob/gh-pages/QUEUE.java)
 
 
 To add an element in a queue, we can use the add() method. The insertion order is not kept in the PriorityQueue. The elements are stored based on the priority order which is ascending by default.
